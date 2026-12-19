@@ -10,3 +10,4 @@ Independent builder. Public projects and tools:
 - **[SantaDraw](https://santadraw.net)** — Free Secret Santa Generator – Draw Names Online in Seconds. No email, no sign-up. Add exclusions, set a budget, and send everyone a private link.
 - **[PyroEquip](https://pyroequip.com)** — Industrial pyrotechnic equipment manufacturer and exporter: sparkler, roman candle, fountain and aerial shell production machinery. → https://pyroequip.com
 - **[ArtCraft Review](https://artcraftreview.com)** — Independent ArtCraft reviews, app guides and practical tool comparisons. → https://artcraftreview.com
+- **[Project Neptune VI](https://neptunevi.com)** — Independent, unofficial public-source status and information reference page (no affiliation claimed; no downloads).
